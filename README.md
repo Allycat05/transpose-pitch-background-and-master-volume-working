@@ -1,0 +1,4 @@
+- Run code
+- Switch between waveforms
+- Play with cutoff, resonance, step on/off, step volume, step pitch, and transpose
+- Start/stop sequence
